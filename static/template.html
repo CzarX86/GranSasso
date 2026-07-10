@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gran Sasso</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<h1>🐷 Gran Sasso</h1>
+<div class="sub">SQLite direto · <span id="stats"></span></div>
+
+<div class="nav" id="nav">
+  <a class="ativo" data-tab="resumo">Resumo</a>
+  <a data-tab="encomendas">📋 Encomendas</a>
+  <a data-tab="animais">Animais</a>
+  <a data-tab="insumos">Estoque</a>
+  <a data-tab="compras">Compras</a>
+  <a data-tab="producao">Ração</a>
+  <a data-tab="formulas">Fórmulas</a>
+  <a data-tab="luiz">Luiz</a>
+  <a data-tab="financeiro">💰 Financeiro</a>
+  <a data-tab="chacara">🌿 Chácara</a>
+</div>
+
+<div id="resumo" class="tab ativo"></div>
+<div id="encomendas" class="tab"></div>
+<div id="animais" class="tab"></div>
+<div id="insumos" class="tab"></div>
+<div id="compras" class="tab"></div>
+<div id="producao" class="tab"></div>
+<div id="formulas" class="tab"></div>
+<div id="luiz" class="tab"></div>
+<div id="financeiro" class="tab"></div>
+<div id="chacara" class="tab"></div>
+
+<div id="modal" class="modal" onclick="if(event.target==this)fechaModal()">
+  <div class="modal-c" id="modal-c"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

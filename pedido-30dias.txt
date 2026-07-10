@@ -1,0 +1,38 @@
+════════════════════════════════════════════════════════════════════════════════
+PEDIDO DE COMPRA — GRAN SASSO — 30 DIAS
+Modelo: Porcos 100% ração | Aves 100% quirera
+Gerado: 15/06/2026
+════════════════════════════════════════════════════════════════════════════════
+
+CONSUMO DIÁRIO (~46 kg/dia)
+────────────────────────────────────────────────────────────────────────────────
+  fubazão:     33,70 kg/dia  (porcos: 100% ração = 80% fubazão)
+  farelo soja:  8,43 kg/dia  (porcos: 100% ração = 20% farelo)
+  milho quirera: 3,90 kg/dia (aves: 100% quirera)
+
+PEDIDO
+────────────────────────────────────────────────────────────────────────────────
+  ITEM               SACAS     KG     R$/kg     TOTAL
+  fubazão           28× 40kg  1.120   R$ 1,60  R$ 1.792,00
+  farelo soja        7× 40kg    280   R$ 2,58  R$   722,40
+  milho quirera      4× 40kg    160   R$ 1,60  R$   256,00
+  ─────────────────────────────────────────────────────
+  TOTAL             39 sacas  1.560 kg           R$ 2.770,40
+
+CUSTO MENSAL REAL (consumo, sem estoque)
+────────────────────────────────────────────────────────────────────────────────
+  Julio: R$ 2.025,05 (82,4%)
+  Luiz:  R$   432,12 (17,6%)  ← reembolso
+  Total: R$ 2.457,16/mês
+
+COMPARAÇÃO COM MODELO ANTIGO (porcos 50% quirera)
+────────────────────────────────────────────────────────────────────────────────
+  Antes: R$ 2.333/mês
+  Agora: R$ 2.457/mês
+  ▲ +R$ 124/mês (+R$ 4,13/dia) — quirera era mais barata que ração
+
+ESTOQUE ATUAL:
+  fubazão:      0 kg — comprar tudo + mínimo
+  farelo soja: 40 kg — cobre ~5 dias
+  quirera:      0 kg — comprar tudo + mínimo (só aves consome pouco)
+════════════════════════════════════════════════════════════════════════════════

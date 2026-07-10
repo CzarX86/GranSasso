@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+
+# Tauri / Rust build
+src-tauri/target/
+web/
+
+# Hermes state
+.hermes/
+
+# IDE
+.vscode/
+.idea/
+
+# Server PID files
+.server*.pid
+
+# Playwright MCP profiles
+.playwright-mcp/
+
+# Backups
+*.bak
